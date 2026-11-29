@@ -32,7 +32,7 @@
   "found": 0
  },
  "chikatsu": {
-  "last": "2026-11-26",
+  "last": "2026-11-30",
   "found": 0
  },
  "chokokan": {
@@ -48,11 +48,11 @@
   "found": 1
  },
  "dougukan": {
-  "last": "2026-11-26",
+  "last": "2026-11-30",
   "found": 0
  },
  "enryakuji": {
-  "last": "2026-11-26",
+  "last": "2026-11-30",
   "found": 0
  },
  "fashion": {
@@ -64,11 +64,11 @@
   "found": 0
  },
  "fujita": {
-  "last": "2026-11-12",
-  "found": 0
+  "last": "2026-11-30",
+  "found": 1
  },
  "fukuda": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "genji": {
@@ -76,7 +76,7 @@
   "found": 3
  },
  "hakusasonso": {
-  "last": "2026-11-26",
+  "last": "2026-11-30",
   "found": 0
  },
  "hakutsuru": {
@@ -112,7 +112,7 @@
   "found": 0
  },
  "hyogo-art": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "hyogo-koko": {
@@ -156,7 +156,7 @@
   "found": 0
  },
  "kanji": {
-  "last": "2026-10-16",
+  "last": "2026-11-30",
   "found": 1
  },
  "kashikoken": {
@@ -176,7 +176,7 @@
   "found": 0
  },
  "kinutani": {
-  "last": "2026-11-23",
+  "last": "2026-11-30",
   "found": 0
  },
  "kobe-museum": {
@@ -195,12 +195,16 @@
   "last": "2026-11-16",
   "found": 0
  },
+ "kosetsu-nakanoshima": {
+  "last": "2026-11-30",
+  "found": 1
+ },
  "kujira": {
   "last": "2026-11-16",
   "found": 0
  },
  "kyohaku": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "kyoto-railway": {
@@ -208,12 +212,12 @@
   "found": 1
  },
  "kyoto-univ": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "kyotomm": {
-  "last": "2026-11-12",
-  "found": 1
+  "last": "2026-11-30",
+  "found": 0
  },
  "maizuru": {
   "last": "2026-11-16",
@@ -252,24 +256,24 @@
   "found": 1
  },
  "momak": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "momaw": {
-  "last": "2026-11-12",
-  "found": 1
+  "last": "2026-11-30",
+  "found": 0
  },
  "nakahechi": {
   "last": "2026-11-16",
   "found": 0
  },
  "nakka": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "nara-art": {
-  "last": "2026-11-12",
-  "found": 0
+  "last": "2026-11-30",
+  "found": 3
  },
  "neiraku": {
   "last": "2026-11-16",
@@ -280,19 +284,19 @@
   "found": 0
  },
  "noma": {
-  "last": "2026-11-23",
+  "last": "2026-11-30",
   "found": 0
  },
  "nomura": {
-  "last": "2026-11-23",
+  "last": "2026-11-30",
   "found": 0
  },
  "omnh": {
-  "last": "2026-11-12",
+  "last": "2026-11-30",
   "found": 0
  },
  "osaka-city-art": {
-  "last": "2026-11-09",
+  "last": "2026-11-30",
   "found": 0
  },
  "osakajo": {
@@ -324,7 +328,7 @@
   "found": 1
  },
  "sakai": {
-  "last": "2026-11-23",
+  "last": "2026-11-30",
   "found": 0
  },
  "sannenzaka": {
@@ -344,7 +348,7 @@
   "found": 0
  },
  "senoku": {
-  "last": "2026-10-29",
+  "last": "2026-11-30",
   "found": 0
  },
  "shiba": {
@@ -432,11 +436,11 @@
   "found": 0
  },
  "yayoi": {
-  "last": "2026-11-23",
+  "last": "2026-11-30",
   "found": 0
  },
  "yuki": {
-  "last": "2026-11-23",
+  "last": "2026-11-30",
   "found": 0
  }
 }
