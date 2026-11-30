@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "note": "展覧会一覧ページ上の、まだデータにない展覧会らしきリンク。会期と内容を確認してから data-exhibitions.js に追加する。",
  "candidates": [
   {
@@ -23,8 +23,14 @@
   {
    "museum_id": "fujita",
    "museum": "藤田美術館",
-   "text": "対戦 11 28 （土） 14:00-15:00 第１回欲しい作品バトル",
-   "url": "https://fujita-museum.or.jp/event/2026/10/30/17677/"
+   "text": "Kids 12 5 （土） 14:00‐14:20 子ども向け解説",
+   "url": "https://fujita-museum.or.jp/event/2026/11/09/17850/"
+  },
+  {
+   "museum_id": "fujita",
+   "museum": "藤田美術館",
+   "text": "Kids 12 26 （土） 14:00‐14:20 子ども向け解説",
+   "url": "https://fujita-museum.or.jp/event/2026/11/09/17841/"
   },
   {
    "museum_id": "kyohaku",
@@ -145,18 +151,6 @@
    "museum": "京都文化博物館",
    "text": "ろうじ店舗の催し",
    "url": "https://www.bunpaku.or.jp/museum-event/roji"
-  },
-  {
-   "museum_id": "bunpaku",
-   "museum": "京都文化博物館",
-   "text": "第37回 工芸美術創工会展 2026.11.25(水) 〜 11.29(日) 5階ミュージアムギャラリー",
-   "url": "https://www.bunpaku.or.jp/gallery_hall/20261125-1129/"
-  },
-  {
-   "museum_id": "bunpaku",
-   "museum": "京都文化博物館",
-   "text": "第四回 花都の會書展 2026.11.28(土) 〜 11.29(日) ６階ミュージアムギャラリー",
-   "url": "https://www.bunpaku.or.jp/gallery_hall/20261128-1129/"
   },
   {
    "museum_id": "hosomi",
@@ -341,8 +335,8 @@
   {
    "museum_id": "kyoto-univ",
    "museum": "京都大学総合博物館",
-   "text": "蝶に会える日 村田泰隆コレクション展 Vol.2 東南アジアが育んだ多様性",
-   "url": "https://www.museum.kyoto-u.ac.jp/special/20231129/"
+   "text": "自 然史 Natural History",
+   "url": "https://www.museum.kyoto-u.ac.jp/exhibit/natural/"
   },
   {
    "museum_id": "hakusasonso",
@@ -663,6 +657,12 @@
    "url": "https://itami-im.jp/about/permanent/"
   },
   {
+   "museum_id": "itami",
+   "museum": "市立伊丹ミュージアム",
+   "text": "歴史 企画展 無料 第50回「むかしのくらし－むかしのことは今につながる・未来へつながる－」展 2027年1月16日（土）～2月21日（日） 会場：展示室６",
+   "url": "https://itami-im.jp/exhibitions/mukashi50/"
+  },
+  {
    "museum_id": "nara-art",
    "museum": "奈良県立美術館",
    "text": "詳細をみる（展覧会ページへのリンク）",
@@ -965,12 +965,6 @@
   {
    "museum_id": "momaw",
    "museum": "和歌山県立近代美術館",
-   "text": "生誕120年 村井正誠展 色のやどり・形のうぶすな",
-   "url": "https://www.momaw.jp/exhibit/2025_muraimasanari/"
-  },
-  {
-   "museum_id": "momaw",
-   "museum": "和歌山県立近代美術館",
    "text": "2026年度の展覧会",
    "url": "https://www.momaw.jp/exhibit_years/2026%e5%b9%b4%e5%ba%a6%e3%81%ae%e5%b1%95%e8%a6%a7%e4%bc%9a/"
   },
@@ -979,6 +973,12 @@
    "museum": "和歌山県立近代美術館",
    "text": "2025年度の展覧会",
    "url": "https://www.momaw.jp/exhibit_years/2025%e5%b9%b4%e5%ba%a6%e3%81%ae%e5%b1%95%e8%a6%a7%e4%bc%9a/"
+  },
+  {
+   "museum_id": "momaw",
+   "museum": "和歌山県立近代美術館",
+   "text": "2024年度の展覧会",
+   "url": "https://www.momaw.jp/exhibit_years/2024%e5%b9%b4%e5%ba%a6%e3%81%ae%e5%b1%95%e8%a6%a7%e4%bc%9a/"
   },
   {
    "museum_id": "wakayama-museum",
