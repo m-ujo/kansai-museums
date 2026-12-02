@@ -8,8 +8,8 @@
   "found": 2
  },
  "ashiya": {
-  "last": "2026-11-26",
-  "found": 1
+  "last": "2026-12-03",
+  "found": 0
  },
  "azuchi": {
   "last": "2026-10-15",
@@ -20,23 +20,23 @@
   "found": 0
  },
  "biwahaku": {
-  "last": "2026-11-23",
+  "last": "2026-12-03",
   "found": 0
  },
  "bunpaku": {
-  "last": "2026-11-19",
-  "found": 1
+  "last": "2026-12-03",
+  "found": 0
  },
  "chado": {
   "last": "2026-11-16",
   "found": 0
  },
  "chikatsu": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "chokokan": {
-  "last": "2026-11-02",
+  "last": "2026-12-03",
   "found": 0
  },
  "cupnoodle": {
@@ -48,11 +48,11 @@
   "found": 1
  },
  "dougukan": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "enryakuji": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "fashion": {
@@ -76,11 +76,11 @@
   "found": 3
  },
  "hakusasonso": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "hakutsuru": {
-  "last": "2026-11-26",
+  "last": "2026-12-03",
   "found": 0
  },
  "heijo": {
@@ -92,7 +92,7 @@
   "found": 0
  },
  "hikone": {
-  "last": "2026-11-26",
+  "last": "2026-12-03",
   "found": 0
  },
  "himeji-lit": {
@@ -164,7 +164,7 @@
   "found": 0
  },
  "kasuga": {
-  "last": "2026-11-26",
+  "last": "2026-12-03",
   "found": 0
  },
  "kawai": {
@@ -244,7 +244,7 @@
   "found": 1
  },
  "mingeikan": {
-  "last": "2026-11-26",
+  "last": "2026-12-03",
   "found": 0
  },
  "minka": {
@@ -284,11 +284,11 @@
   "found": 0
  },
  "noma": {
-  "last": "2026-11-30",
-  "found": 0
+  "last": "2026-12-03",
+  "found": 1
  },
  "nomura": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "omnh": {
@@ -304,23 +304,27 @@
   "found": 0
  },
  "otani": {
-  "last": "2026-11-26",
+  "last": "2026-12-03",
   "found": 0
  },
  "otsu": {
-  "last": "2026-11-23",
+  "last": "2026-12-03",
   "found": 0
  },
  "oyamazaki": {
   "last": "2026-11-26",
   "found": 0
  },
+ "raku": {
+  "last": "2026-12-03",
+  "found": 1
+ },
  "reihokan": {
-  "last": "2026-11-26",
+  "last": "2026-12-03",
   "found": 0
  },
  "ryukoku": {
-  "last": "2026-11-23",
+  "last": "2026-12-03",
   "found": 0
  },
  "sagawa": {
@@ -328,8 +332,8 @@
   "found": 1
  },
  "sakai": {
-  "last": "2026-11-30",
-  "found": 0
+  "last": "2026-12-03",
+  "found": 1
  },
  "sannenzaka": {
   "last": "2026-11-19",
@@ -348,7 +352,7 @@
   "found": 0
  },
  "senoku": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "shiba": {
@@ -356,7 +360,7 @@
   "found": 0
  },
  "shiga-art": {
-  "last": "2026-11-23",
+  "last": "2026-12-03",
   "found": 0
  },
  "shohaku": {
@@ -396,8 +400,8 @@
   "found": 0
  },
  "todaiji": {
-  "last": "2026-11-19",
-  "found": 1
+  "last": "2026-12-03",
+  "found": 0
  },
  "togei": {
   "last": "2026-11-23",
@@ -436,11 +440,11 @@
   "found": 0
  },
  "yayoi": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  },
  "yuki": {
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "found": 0
  }
 }
