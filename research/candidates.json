@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-03",
  "note": "展覧会一覧ページ上の、まだデータにない展覧会らしきリンク。会期と内容を確認してから data-exhibitions.js に追加する。",
  "candidates": [
   {
@@ -9,16 +9,16 @@
    "url": "https://nakka-art.jp/exhibition/date-held/"
   },
   {
-   "museum_id": "osaka-city-art",
-   "museum": "大阪市立美術館",
-   "text": "特別展・特別陳列",
-   "url": "https://www.osaka-art-museum.jp/index.php/special_exhibition"
-  },
-  {
    "museum_id": "omnh",
    "museum": "大阪市立自然史博物館",
    "text": "テーマ展示・ミニ展示",
    "url": "https://omnh.jp/archives/category/%e3%83%86%e3%83%bc%e3%83%9e%e5%b1%95%e7%a4%ba%e3%83%bb%e3%83%9f%e3%83%8b%e5%b1%95%e7%a4%ba"
+  },
+  {
+   "museum_id": "omnh",
+   "museum": "大阪市立自然史博物館",
+   "text": "新春ミニ展示「未年展」～ヒツジにちなんだいろいろな標本や資料～",
+   "url": "https://omnh.jp/archives/13124"
   },
   {
    "museum_id": "fujita",
@@ -29,8 +29,26 @@
   {
    "museum_id": "fujita",
    "museum": "藤田美術館",
+   "text": "バトル 12 19 （土） 14:00-15:00 第２回欲しい作品バトル",
+   "url": "https://fujita-museum.or.jp/event/2026/12/01/18172/"
+  },
+  {
+   "museum_id": "fujita",
+   "museum": "藤田美術館",
    "text": "Kids 12 26 （土） 14:00‐14:20 子ども向け解説",
    "url": "https://fujita-museum.or.jp/event/2026/11/09/17841/"
+  },
+  {
+   "museum_id": "fujita",
+   "museum": "藤田美術館",
+   "text": "Kids 1 6 （水） 14:00- 子ども向け解説",
+   "url": "https://fujita-museum.or.jp/event/2026/03/07/13814/"
+  },
+  {
+   "museum_id": "fujita",
+   "museum": "藤田美術館",
+   "text": "Kids 1 30 （土） 14:00- 子ども向け解説",
+   "url": "https://fujita-museum.or.jp/event/2026/03/07/13814/"
   },
   {
    "museum_id": "kyohaku",
@@ -153,6 +171,36 @@
    "url": "https://www.bunpaku.or.jp/museum-event/roji"
   },
   {
+   "museum_id": "bunpaku",
+   "museum": "京都文化博物館",
+   "text": "第百九回「表展」 2026.12.4(金) 〜 12.6(日) 5階ミュージアムギャラリー",
+   "url": "https://www.bunpaku.or.jp/gallery_hall/20261204-1206/"
+  },
+  {
+   "museum_id": "bunpaku",
+   "museum": "京都文化博物館",
+   "text": "第54回 京都女流京華会 いけばな展 2026.12.5(土) 〜 12.6(日) ６階ミュージアムギャラリー",
+   "url": "https://www.bunpaku.or.jp/gallery_hall/20261205-1206/"
+  },
+  {
+   "museum_id": "bunpaku",
+   "museum": "京都文化博物館",
+   "text": "永井豪展：シンポジウム 2026.12.13(日) 6階ミュージアムギャラリー",
+   "url": "https://www.bunpaku.or.jp/exhi_special_post/20261128-20270111/#sp_20261213"
+  },
+  {
+   "museum_id": "bunpaku",
+   "museum": "京都文化博物館",
+   "text": "歳暮清輝 ― 中日当代芸術交流展 2026.12.16(水) 〜 12.18(金) ６階ミュージアムギャラリー",
+   "url": "https://www.bunpaku.or.jp/gallery_hall/20261216-1218/"
+  },
+  {
+   "museum_id": "bunpaku",
+   "museum": "京都文化博物館",
+   "text": "書 十二月の会展 2026.12.16(水) 〜 12.20(日) 5階ミュージアムギャラリー",
+   "url": "https://www.bunpaku.or.jp/gallery_hall/20261216-1220/"
+  },
+  {
    "museum_id": "hosomi",
    "museum": "細見美術館",
    "text": "展覧会特設ページ",
@@ -187,12 +235,6 @@
    "museum": "福田美術館",
    "text": "展覧会一覧を見る",
    "url": "https://fukuda-art-museum.jp/exhibition"
-  },
-  {
-   "museum_id": "fukuda",
-   "museum": "福田美術館",
-   "text": "図録「果蔬図巻と菜蟲譜」が「第68回 全国カタログ展」にて受賞！",
-   "url": "https://fukuda-art-museum.jp/info/202611185123"
   },
   {
    "museum_id": "kyotomm",
@@ -1069,12 +1111,6 @@
    "museum": "高野山霊宝館",
    "text": "展示替えに伴う臨時休館日のお知らせ",
    "url": "https://reihokan.or.jp/pages/151?detail=1&b_id=908&r_id=124#block908"
-  },
-  {
-   "museum_id": "reihokan",
-   "museum": "高野山霊宝館",
-   "text": "第46回大宝蔵展「高野山の名宝 ～大集合！ 金剛峯寺の宝物～」開催のお知らせです。",
-   "url": "https://reihokan.or.jp/pages/151?detail=1&b_id=908&r_id=113#block908"
   }
  ]
 }
