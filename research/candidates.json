@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-07",
  "note": "展覧会一覧ページ上の、まだデータにない展覧会らしきリンク。会期と内容を確認してから data-exhibitions.js に追加する。",
  "candidates": [
   {
@@ -19,12 +19,6 @@
    "museum": "大阪市立自然史博物館",
    "text": "新春ミニ展示「未年展」～ヒツジにちなんだいろいろな標本や資料～",
    "url": "https://omnh.jp/archives/13124"
-  },
-  {
-   "museum_id": "fujita",
-   "museum": "藤田美術館",
-   "text": "Kids 12 5 （土） 14:00‐14:20 子ども向け解説",
-   "url": "https://fujita-museum.or.jp/event/2026/11/09/17850/"
   },
   {
    "museum_id": "fujita",
@@ -173,18 +167,6 @@
   {
    "museum_id": "bunpaku",
    "museum": "京都文化博物館",
-   "text": "第百九回「表展」 2026.12.4(金) 〜 12.6(日) 5階ミュージアムギャラリー",
-   "url": "https://www.bunpaku.or.jp/gallery_hall/20261204-1206/"
-  },
-  {
-   "museum_id": "bunpaku",
-   "museum": "京都文化博物館",
-   "text": "第54回 京都女流京華会 いけばな展 2026.12.5(土) 〜 12.6(日) ６階ミュージアムギャラリー",
-   "url": "https://www.bunpaku.or.jp/gallery_hall/20261205-1206/"
-  },
-  {
-   "museum_id": "bunpaku",
-   "museum": "京都文化博物館",
    "text": "永井豪展：シンポジウム 2026.12.13(日) 6階ミュージアムギャラリー",
    "url": "https://www.bunpaku.or.jp/exhi_special_post/20261128-20270111/#sp_20261213"
   },
@@ -259,12 +241,6 @@
    "museum": "京都国際マンガミュージアム",
    "text": "常設コーナー",
    "url": "https://kyotomm.jp/event_category/permanent"
-  },
-  {
-   "museum_id": "kyotomm",
-   "museum": "京都国際マンガミュージアム",
-   "text": "ヤッサン一座の紙芝居スペシャル「京都から“走れ！地球を紙芝居”」 2026年12月6日（日）",
-   "url": "https://kyotomm.jp/ee/yassan-kamishibai-special/"
   },
   {
    "museum_id": "oyamazaki",
@@ -564,12 +540,6 @@
    "museum_id": "otani",
    "museum": "西宮市大谷記念美術館",
    "text": "▶ 展覧会詳細",
-   "url": "http://otanimuseum.jp/exhibition_261031.html"
-  },
-  {
-   "museum_id": "otani",
-   "museum": "西宮市大谷記念美術館",
-   "text": "▶ 展覧会詳細",
    "url": "http://otanimuseum.jp/exhibition_270116.html"
   },
   {
@@ -583,6 +553,12 @@
    "museum": "西宮市大谷記念美術館",
    "text": "▶ 展覧会詳細",
    "url": "http://otanimuseum.jp/exhibition_260822.html"
+  },
+  {
+   "museum_id": "otani",
+   "museum": "西宮市大谷記念美術館",
+   "text": "▶ 展覧会詳細",
+   "url": "http://otanimuseum.jp/exhibition_261031.html"
   },
   {
    "museum_id": "ashiya",
@@ -697,12 +673,6 @@
    "museum": "市立伊丹ミュージアム",
    "text": "歴史常設展示",
    "url": "https://itami-im.jp/about/permanent/"
-  },
-  {
-   "museum_id": "itami",
-   "museum": "市立伊丹ミュージアム",
-   "text": "歴史 企画展 無料 第50回「むかしのくらし－むかしのことは今につながる・未来へつながる－」展 2027年1月16日（土）～2月21日（日） 会場：展示室６",
-   "url": "https://itami-im.jp/exhibitions/mukashi50/"
   },
   {
    "museum_id": "nara-art",
@@ -1091,8 +1061,8 @@
   {
    "museum_id": "wakayama-museum",
    "museum": "和歌山県立博物館",
-   "text": "世界遺産「紀伊山地の霊場と参詣道」登録20周年記念特別展 聖地巡礼 ―熊野と高野― 第Ⅲ期 人・道・祈り―紀伊路・伊勢路・大辺路をゆく―",
-   "url": "https://hakubutu.wakayama.jp/exhibit/seitijunrei-3/"
+   "text": "2025年度の展覧会",
+   "url": "https://hakubutu.wakayama.jp/exhibit_years/2025%e5%b9%b4%e5%ba%a6%e3%81%ae%e5%b1%95%e8%a6%a7%e4%bc%9a/"
   },
   {
    "museum_id": "reihokan",
