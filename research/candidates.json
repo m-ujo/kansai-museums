@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-10",
  "note": "展覧会一覧ページ上の、まだデータにない展覧会らしきリンク。会期と内容を確認してから data-exhibitions.js に追加する。",
  "candidates": [
   {
@@ -9,16 +9,16 @@
    "url": "https://nakka-art.jp/exhibition/date-held/"
   },
   {
-   "museum_id": "omnh",
-   "museum": "大阪市立自然史博物館",
-   "text": "テーマ展示・ミニ展示",
-   "url": "https://omnh.jp/archives/category/%e3%83%86%e3%83%bc%e3%83%9e%e5%b1%95%e7%a4%ba%e3%83%bb%e3%83%9f%e3%83%8b%e5%b1%95%e7%a4%ba"
+   "museum_id": "osaka-city-art",
+   "museum": "大阪市立美術館",
+   "text": "特別展・特別陳列",
+   "url": "https://www.osaka-art-museum.jp/index.php/special_exhibition"
   },
   {
-   "museum_id": "omnh",
-   "museum": "大阪市立自然史博物館",
-   "text": "新春ミニ展示「未年展」～ヒツジにちなんだいろいろな標本や資料～",
-   "url": "https://omnh.jp/archives/13124"
+   "museum_id": "osaka-city-art",
+   "museum": "大阪市立美術館",
+   "text": "開催予定 ミュシャ・トラスト所蔵 特別展「ミュシャ－祈りとヴィジョン」知られざる〈スラヴ叙事詩〉への軌跡 2027.10.16～2028.01.23 特別展",
+   "url": "https://www.osaka-art-museum.jp/special_exhibition/mucha"
   },
   {
    "museum_id": "fujita",
@@ -781,6 +781,12 @@
    "museum": "滋賀県立美術館",
    "text": "すべての展覧会",
    "url": "https://www.shigamuseum.jp/exhibitions/"
+  },
+  {
+   "museum_id": "shiga-art",
+   "museum": "滋賀県立美術館",
+   "text": "常設展 ニューSMoAコレクション＋京都画壇の動物画 2026年12月9日（水）〜2027年2月14日（日）",
+   "url": "https://www.shigamuseum.jp/exhibitions/15522/"
   },
   {
    "museum_id": "biwahaku",
