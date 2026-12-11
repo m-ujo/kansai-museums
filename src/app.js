@@ -577,6 +577,12 @@ const pause=()=>{paused=true;clearInterval(timer);},resume=()=>{paused=false;res
 fig.addEventListener('mouseenter',pause);fig.addEventListener('mouseleave',resume);
 fig.addEventListener('focusin',pause);fig.addEventListener('focusout',resume);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else restart();});
+// 左右にスワイプ（マウスならドラッグ）で前後の作品へ。縦の動きはスクロールにゆずる
+let sx=0,sy=0,sid=null;
+st.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;sid=e.pointerId;sx=e.clientX;sy=e.clientY;});
+st.addEventListener('pointerup',e=>{if(e.pointerId!==sid)return;sid=null;const dx=e.clientX-sx,dy=e.clientY-sy;
+ if(Math.abs(dx)>=40&&Math.abs(dx)>Math.abs(dy)*1.5){show((i+(dx<0?1:-1)+ART.length)%ART.length);restart();}});
+st.addEventListener('pointercancel',()=>{sid=null;});
 show(i);restart();})();
 window.KMT={openStatus:openStatus,exStatus:exStatus,MUSEUMS:MUSEUMS,EXHIBITIONS:EXHIBITIONS};
 })();

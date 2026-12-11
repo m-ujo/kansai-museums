@@ -733,7 +733,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media (max-width:899px){.fv{order:9}}
 .masthead .wrap{grid-auto-flow:row dense}
 .fv{margin:0;display:grid;gap:8px}
-.fv-stage{position:relative;height:clamp(220px,26vw,320px)}
+.fv-stage{position:relative;height:clamp(220px,26vw,320px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .fv-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:right center;opacity:0;transition:opacity 1.2s ease}
 .fv-stage img.on{opacity:1}
 @media (max-width:899px){.fv-stage img{object-position:center}}
@@ -1039,7 +1039,7 @@ a.tl-bar{display:block}
 <header class="masthead">
   <div class="wrap">
     <button type="button" class="theme-toggle" id="theme-toggle"></button>
-    <p class="version">ver 1.03</p>
+    <p class="version">ver 1.04</p>
     <p class="eyebrow">大阪・京都・兵庫・奈良・滋賀・和歌山・三重</p>
     <h1>関西ミュージアム手帖</h1>
     <p class="lede">2府5県の美術館・博物館を、編集部の視点で選んで案内する手帖。今日開いている館、会期中の展覧会、テーマ別の特集から行き先を決められます。</p>
@@ -2687,6 +2687,12 @@ const pause=()=>{paused=true;clearInterval(timer);},resume=()=>{paused=false;res
 fig.addEventListener('mouseenter',pause);fig.addEventListener('mouseleave',resume);
 fig.addEventListener('focusin',pause);fig.addEventListener('focusout',resume);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else restart();});
+// 左右にスワイプ（マウスならドラッグ）で前後の作品へ。縦の動きはスクロールにゆずる
+let sx=0,sy=0,sid=null;
+st.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;sid=e.pointerId;sx=e.clientX;sy=e.clientY;});
+st.addEventListener('pointerup',e=>{if(e.pointerId!==sid)return;sid=null;const dx=e.clientX-sx,dy=e.clientY-sy;
+ if(Math.abs(dx)>=40&&Math.abs(dx)>Math.abs(dy)*1.5){show((i+(dx<0?1:-1)+ART.length)%ART.length);restart();}});
+st.addEventListener('pointercancel',()=>{sid=null;});
 show(i);restart();})();
 window.KMT={openStatus:openStatus,exStatus:exStatus,MUSEUMS:MUSEUMS,EXHIBITIONS:EXHIBITIONS};
 })();
