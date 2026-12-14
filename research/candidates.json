@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-14",
  "note": "展覧会一覧ページ上の、まだデータにない展覧会らしきリンク。会期と内容を確認してから data-exhibitions.js に追加する。",
  "candidates": [
   {
@@ -7,18 +7,6 @@
    "museum": "大阪中之島美術館",
    "text": "開催予定の展覧会",
    "url": "https://nakka-art.jp/exhibition/date-held/"
-  },
-  {
-   "museum_id": "osaka-city-art",
-   "museum": "大阪市立美術館",
-   "text": "特別展・特別陳列",
-   "url": "https://www.osaka-art-museum.jp/index.php/special_exhibition"
-  },
-  {
-   "museum_id": "osaka-city-art",
-   "museum": "大阪市立美術館",
-   "text": "開催予定 ミュシャ・トラスト所蔵 特別展「ミュシャ－祈りとヴィジョン」知られざる〈スラヴ叙事詩〉への軌跡 2027.10.16～2028.01.23 特別展",
-   "url": "https://www.osaka-art-museum.jp/special_exhibition/mucha"
   },
   {
    "museum_id": "fujita",
@@ -163,12 +151,6 @@
    "museum": "京都文化博物館",
    "text": "ろうじ店舗の催し",
    "url": "https://www.bunpaku.or.jp/museum-event/roji"
-  },
-  {
-   "museum_id": "bunpaku",
-   "museum": "京都文化博物館",
-   "text": "永井豪展：シンポジウム 2026.12.13(日) 6階ミュージアムギャラリー",
-   "url": "https://www.bunpaku.or.jp/exhi_special_post/20261128-20270111/#sp_20261213"
   },
   {
    "museum_id": "bunpaku",
@@ -527,12 +509,6 @@
   {
    "museum_id": "hitohaku",
    "museum": "兵庫県立人と自然の博物館",
-   "text": "「但馬牛博物館×ひとはくコラボ展2026『但馬牛ビデオ劇場＆但馬牛のうた・詩展』」",
-   "url": "https://www.hitohaku.jp/exhibition/planning/tajimaushi2026.html"
-  },
-  {
-   "museum_id": "hitohaku",
-   "museum": "兵庫県立人と自然の博物館",
    "text": "ひとはくで展示がしたい",
    "url": "https://www.hitohaku.jp/exhibition/everyone.html"
   },
@@ -589,6 +565,12 @@
    "museum": "芦屋市立美術博物館",
    "text": "最新のイベント",
    "url": "https://ashiya-museum.jp/event-program_new/"
+  },
+  {
+   "museum_id": "hakutsuru",
+   "museum": "白鶴美術館",
+   "text": "新館 アナトリアのメダリオン・ランプ文",
+   "url": "https://www.hakutsuru-museum.org/exhibition/2026autumn-annex/"
   },
   {
    "museum_id": "hakutsuru",
@@ -655,12 +637,6 @@
    "museum": "白鶴美術館",
    "text": "本館 中国陶磁の植物文 ―清雅と繁栄の象徴",
    "url": "https://www.hakutsuru-museum.org/exhibition/2023autumn-main/"
-  },
-  {
-   "museum_id": "hakutsuru",
-   "museum": "白鶴美術館",
-   "text": "新館 アナトリア絨毯の植物文 ―豊穣のイメージ",
-   "url": "https://www.hakutsuru-museum.org/exhibition/2023autumn-annex/"
   },
   {
    "museum_id": "itami",
@@ -781,12 +757,6 @@
    "museum": "滋賀県立美術館",
    "text": "すべての展覧会",
    "url": "https://www.shigamuseum.jp/exhibitions/"
-  },
-  {
-   "museum_id": "shiga-art",
-   "museum": "滋賀県立美術館",
-   "text": "常設展 ニューSMoAコレクション＋京都画壇の動物画 2026年12月9日（水）〜2027年2月14日（日）",
-   "url": "https://www.shigamuseum.jp/exhibitions/15522/"
   },
   {
    "museum_id": "biwahaku",
