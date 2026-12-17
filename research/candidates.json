@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "note": "展覧会一覧ページ上の、まだデータにない展覧会らしきリンク。会期と内容を確認してから data-exhibitions.js に追加する。",
  "candidates": [
   {
@@ -7,6 +7,12 @@
    "museum": "大阪中之島美術館",
    "text": "開催予定の展覧会",
    "url": "https://nakka-art.jp/exhibition/date-held/"
+  },
+  {
+   "museum_id": "osaka-city-art",
+   "museum": "大阪市立美術館",
+   "text": "特別展・特別陳列",
+   "url": "https://www.osaka-art-museum.jp/index.php/special_exhibition"
   },
   {
    "museum_id": "fujita",
